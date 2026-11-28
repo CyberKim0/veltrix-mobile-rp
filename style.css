@@ -417,3 +417,10 @@ footer p {
     flex-wrap: wrap;
     gap: 15px;
 }
+
+/* Fix Veltrix header logo size */
+header .logo img {
+    width: 45px !important;
+    height: 45px !important;
+    object-fit: contain;
+}
